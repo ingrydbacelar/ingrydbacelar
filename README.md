@@ -33,7 +33,7 @@ Sou estudante de **Ciência da Computação**, interessada em transformar dados 
 <table>
   <tr>
     <td width="33%" align="center">
-      <strong>Local Email Validator</strong>
+      <strong>Email Validator</strong>
       <br><br>
       Verificador de e-mails executado localmente, desenvolvido para reduzir a dependência de serviços externos e otimizar o processo de validação.
       <br><br>
@@ -49,7 +49,7 @@ Sou estudante de **Ciência da Computação**, interessada em transformar dados 
       <br><br>
     </td>
     <td width="33%" align="center">
-      <strong>ICP Website Analyzer</strong>
+      <strong>ICP Classifier</strong>
       <br><br>
       Analisa automaticamente o site de uma empresa para identificar características e determinar se ela se encaixa em um perfil de cliente ideal (ICP).
       <br><br>
@@ -77,7 +77,7 @@ Sou estudante de **Ciência da Computação**, interessada em transformar dados 
       <br><br>
     </td>
     <td width="33%" align="center">
-      <strong>Sales Data Analyzer</strong>
+      <strong>Aproveitamento semanal</strong>
       <br><br>
       Automação desenvolvida para <strong>coletar os dados das planilhas da semana e gerar análises de aproveitamento</strong>, reduzindo o trabalho manual de consolidação das informações.
       <br><br>
