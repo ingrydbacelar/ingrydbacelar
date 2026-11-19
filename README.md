@@ -41,7 +41,7 @@ Sou estudante de **Ciência da Computação**, interessada em transformar dados 
       <br><br>
     </td>
     <td width="33%" align="center">
-      <strong>Company Profile Analyzer</strong>
+      <strong>Analisar empresas</strong>
       <br><br>
       Analisa o perfil e as principais dores de uma empresa, transformando essas informações em um roteiro estratégico para abordagem comercial.
       <br><br>
