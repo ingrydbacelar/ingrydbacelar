@@ -24,7 +24,8 @@
 
 ## Sobre mim
 
-Sou estudante de **Ciência da Computação**, interessada em transformar dados em soluções inteligentes e explorar como a tecnologia pode contribuir para ambientes mais seguros. Direciono meus estudos e projetos principalmente para **Dados & Inteligência Artificial**, com interesse crescente em **Cibersegurança** e, de forma complementar, em **Computação Forense**.
+Estudante de **Ciência da Computação** com foco em Dados e Inteligência Artificial. Desenvolvo automações e
+ferramentas que transformam informações dispersas em análises e decisões comerciais.
 
 ---
 
